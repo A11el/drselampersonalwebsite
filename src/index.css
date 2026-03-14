@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System — Dr. Selam Aklilu Personal Brand */
+/* All colors MUST be HSL */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --background: 210 20% 98%;
+    --foreground: 210 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 25% 12%;
+
+    /* Deep Teal — primary brand */
+    --primary: 174 72% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Soft Blue — secondary accent */
+    --secondary: 210 55% 92%;
+    --secondary-foreground: 210 25% 20%;
+
+    /* Muted surfaces */
+    --muted: 210 20% 95%;
+    --muted-foreground: 210 15% 50%;
+
+    /* Teal accent */
+    --accent: 174 60% 92%;
+    --accent-foreground: 174 72% 22%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & inputs */
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 174 72% 28%;
+
+    --radius: 0.75rem;
+
+    /* Extended brand tokens */
+    --teal-light: 174 60% 92%;
+    --teal-mid: 174 65% 45%;
+    --blue-soft: 210 65% 58%;
+    --blue-light: 210 55% 93%;
+    --grey-warm: 210 15% 95%;
+    --grey-mid: 210 10% 60%;
+    --white: 0 0% 100%;
+    --surface: 210 30% 97%;
+    --hero-gradient: linear-gradient(135deg, hsl(174 72% 28%) 0%, hsl(199 65% 35%) 50%, hsl(210 65% 45%) 100%);
+    --card-shadow: 0 4px 24px -4px hsl(174 72% 28% / 0.12);
+    --card-shadow-hover: 0 12px 40px -8px hsl(174 72% 28% / 0.22);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 174 72% 28%;
+  }
+
+  .dark {
+    --background: 210 25% 8%;
+    --foreground: 210 20% 95%;
+    --card: 210 25% 10%;
+    --card-foreground: 210 20% 95%;
+    --popover: 210 25% 10%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 174 65% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 25% 18%;
+    --secondary-foreground: 210 20% 85%;
+    --muted: 210 25% 15%;
+    --muted-foreground: 210 15% 60%;
+    --accent: 174 40% 20%;
+    --accent-foreground: 174 65% 70%;
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 20% 20%;
+    --input: 210 20% 20%;
+    --ring: 174 65% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-20;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .text-brand-gradient {
+    background: var(--hero-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300;
+    box-shadow: var(--card-shadow);
+  }
+
+  .card-hover:hover {
+    box-shadow: var(--card-shadow-hover);
+    transform: translateY(-3px);
+  }
+
+  .hero-bg {
+    background: var(--hero-gradient);
+  }
+
+  .glass-card {
+    background: hsl(var(--white) / 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--border));
+  }
+}
+.relative{
+  margin-bottom: 30px;
+}
