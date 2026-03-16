@@ -55,11 +55,8 @@ export default function Contact() {
               Get in Touch
             </span>
             <h1 className="font-serif text-5xl lg:text-6xl font-bold text-primary-foreground mb-6">
-              Book an Appointment
+              Contact
             </h1>
-            <p className="text-xl text-primary-foreground/80 max-w-2xl mx-auto">
-              Take the first step toward better spine health. Our team is ready to help you start your journey to a pain-free life.
-            </p>
           </motion.div>
         </div>
       </section>
@@ -132,8 +129,7 @@ export default function Contact() {
                   </div>
                 ) : (
                   <>
-                    <h2 className="font-serif text-2xl font-bold text-foreground mb-2">Request an Appointment</h2>
-                    <p className="text-muted-foreground mb-8">Fill out the form below and our team will get back to you within 24 hours.</p>
+                    
                     <form onSubmit={handleSubmit} className="space-y-5">
                       <div className="grid md:grid-cols-2 gap-5">
                         <div>
@@ -175,8 +171,6 @@ export default function Contact() {
                             value={form.service}
                             onChange={(e) => setForm({ ...form, service: e.target.value })}
                           >
-                            <option value="">Select a service</option>
-                            {services.map((s) => <option key={s} value={s}>{s}</option>)}
                           </select>
                         </div>
                       </div>
@@ -202,7 +196,7 @@ export default function Contact() {
                         ) : (
                           <>
                             <Send className="w-4 h-4" />
-                            Send Appointment Request
+                            Contact Us
                           </>
                         )}
                       </Button>
